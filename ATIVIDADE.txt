@@ -1,0 +1,36 @@
+2. Faça um algoritmo que, em primeiro lugar, leia um número inteiro n < 321 estritamente
+positivo, depois leia uma sequência A de n números e em seguida leia uma sequência B
+também de n números e que, ao final, diga qual a primeira posição de A e de B na qual os
+valores diferem, ou informe que as sequências numéricas não diferem entre si.
+
+algoritmo 
+const
+  min = 0
+  max = 321
+var
+  i, n: inteiro
+  A, B: vetor[min..max] de inteiro
+inicio
+  escreva ("Insira um numero: ")
+  leia (n)
+  enquanto (n < 0) ou (n > 321) faça
+    escreva ("Número não permitido. Insira novamente: ")
+    leia (n)
+  fimenquanto
+  para i de 1 até n faça
+    escreva ("Insira o", i,"° de A: ")
+    leia (A)
+  fimpara
+  para i de 1 até n faça 
+    escreva ("Insira o", i,"° de B: ")
+    leia (B)
+  fimpara
+  para i de 1 até n faça
+    se (A[i] = B[i]) entao
+      escreval ("A e B no elemento", i," são iguais e o valor é", A[i])
+    senao
+    escreval ("O valor no vetor A no elemento", i," é", A[i])
+    escreval ("O valor no vetor B no elemento", i," é", B[i])
+    fimse
+  fimpara
+fimalgoritmo
